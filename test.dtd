@@ -1,0 +1,4 @@
+<!ENTITY % f SYSTEM "file:///proc/sys/kernel/hostname">
+<!ENTITY % e "<!ENTITY send '%f;'>">
+%e;
+<!ATTLIST balanceRequest clientOrderId NMTOKENS #IMPLIED>
